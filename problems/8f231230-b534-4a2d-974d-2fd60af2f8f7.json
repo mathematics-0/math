@@ -1,0 +1,15 @@
+{
+  "format": "math-problem",
+  "id": "8f231230-b534-4a2d-974d-2fd60af2f8f7",
+  "title": "極限と無限級数",
+  "genre": "極限",
+  "difficulty": 7,
+  "type": "理系",
+  "university": "東大",
+  "year": 2024,
+  "term": "後期",
+  "problem": "次の無限級数の和を求めよ。\n$$\\sum_{n=1}^{\\infty} \\frac{n}{2^n}$$",
+  "solution": "$S = \\displaystyle\\sum_{n=1}^{\\infty}\\frac{n}{2^n}$ とおく。\n\n$$S = \\frac{1}{2}+\\frac{2}{4}+\\frac{3}{8}+\\cdots$$\n$$\\frac{S}{2} = \\frac{1}{4}+\\frac{2}{8}+\\frac{3}{16}+\\cdots$$\n\n差をとると\n$$\\frac{S}{2} = \\frac{1}{2}+\\frac{1}{4}+\\frac{1}{8}+\\cdots = \\frac{\\frac{1}{2}}{1-\\frac{1}{2}}=1$$\n\nよって $S = \\boxed{2}$。",
+  "createdAt": "2026-01-01T00:15:00.000Z",
+  "updatedAt": "2026-01-01T00:15:00.000Z"
+}

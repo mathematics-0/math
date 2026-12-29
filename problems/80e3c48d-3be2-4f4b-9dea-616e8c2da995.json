@@ -1,0 +1,15 @@
+{
+  "format": "math-problem",
+  "id": "80e3c48d-3be2-4f4b-9dea-616e8c2da995",
+  "title": "確率——反復試行",
+  "genre": "場合の数と確率",
+  "difficulty": 5,
+  "type": "共通",
+  "university": "東北大",
+  "year": 2024,
+  "term": "前期",
+  "problem": "1 個のサイコロを $n$ 回投げるとき、出た目の最大値がちょうど 5 になる確率 $P_n$ を求めよ。",
+  "solution": "「最大値が 5 以下」かつ「最大値が 4 以下」でない確率を取る。\n\n$$P_n = \\left(\\frac{5}{6}\\right)^n - \\left(\\frac{4}{6}\\right)^n = \\left(\\frac{5}{6}\\right)^n - \\left(\\frac{2}{3}\\right)^n$$\n\n**確認：** $n=1$ のとき $P_1 = \\dfrac{5}{6}-\\dfrac{4}{6}=\\dfrac{1}{6}$（5 の目が出る確率）✓",
+  "createdAt": "2026-01-01T00:10:00.000Z",
+  "updatedAt": "2026-01-01T00:10:00.000Z"
+}
