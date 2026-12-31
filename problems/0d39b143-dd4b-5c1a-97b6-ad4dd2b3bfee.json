@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "0d39b143-dd4b-5c1a-97b6-ad4dd2b3bfee",
+  "title": "北大 2003年度 文系第2問",
+  "genre": "微分・積分",
+  "difficulty": 4,
+  "type": "文系",
+  "university": "北大",
+  "year": 2003,
+  "term": "前期",
+  "problem": "実数 $a$，$b$，$c$ に対して $f(x) = ax^2 + bx + c$ とおく。このとき次の $2$ つの等式\n$\\displaystyle \\int_0^1 f'(x)(px + q) dx = \\dfrac{1}{2}$，$\\displaystyle \\int _{-1}^1 f'(x)(px + q) dx = 0$\nを満たす実数 $p$，$q$ が存在するための $a$，$b$，$c$ の条件と，そのときの $p$，$q$ を求めよ。ただし，$f'(x)$ は $f(x)$ の導関数である。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

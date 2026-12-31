@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "9bd7a362-6ac5-533c-b19e-91f33f8ef1e8",
+  "title": "北大 2009年度 理系第4問",
+  "genre": "図形と方程式",
+  "difficulty": 5,
+  "type": "理系",
+  "university": "北大",
+  "year": 2009,
+  "term": "前期",
+  "problem": "$0 < a < 1$，$0 < \\theta < \\pi$ とする。$4$ 点 $O(0, 0)$，$A(a, 0)$，$P(\\cos \\theta , \\sin \\theta )$，$Q(x, y)$ が条件\n$OQ = AQ = PQ$\nをみたすとする。このとき，以下の問いに答えよ。\n\n(1) 点 $Q$ の座標を $a$ と $\\theta$ で表せ。\n\n(2) $a$ を固定する。$0 < \\theta < \\pi$ の範囲で $\\theta$ が動くとき，$y$ の最小値を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

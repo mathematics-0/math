@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "a82c5984-b6e1-5aaa-a368-c47514032ce9",
+  "title": "北大 2021年度 文系第1問",
+  "genre": "数列",
+  "difficulty": 3,
+  "type": "文系",
+  "university": "北大",
+  "year": 2021,
+  "term": "前期",
+  "problem": "初項から第 $n$ 項までの和 $S_n$ が $S_n = \\dfrac{1}{6} n(n + 1)(2n + 7)$ （$n = 1, 2, 3, \\cdots$） で表される数列 $\\{a_n\\}$ がある。\n(1) $\\{a_n\\}$ の一般項を求めよ。\n(2) $\\displaystyle \\sum_{k=1}^n \\dfrac{1}{a_k}$ を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

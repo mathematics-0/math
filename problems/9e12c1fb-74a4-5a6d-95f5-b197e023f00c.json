@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "9e12c1fb-74a4-5a6d-95f5-b197e023f00c",
+  "title": "北大 1997年度 理系第5問",
+  "genre": "平面上の曲線と複素数平面",
+  "difficulty": 6,
+  "type": "理系",
+  "university": "北大",
+  "year": 1997,
+  "term": "前期",
+  "problem": "（【６】との選択）\n複素数 $\\alpha$，$\\beta$ （ただし，$\\alpha \\beta \\neq 0$） が与えられている。$\\alpha = a + bi$，$\\beta = c + di$ （$a$，$b$，$c$，$d$ は実数，$i = \\sqrt{-1}$） とおく。\n\n(1) 複素数 $z_0$ を，$\\bar{\\alpha } + \\beta \\neq 0$ の場合は $z_0 = (b - d) + (a + c)i$ と定め，$\\bar{\\alpha } + \\beta = 0$ の場合は $z_0 = -a + bi$ と定める。$|\\alpha | = |\\beta |$ のとき，$z_0$ は $z$ の方程式 $\\alpha z + \\beta \\bar{z} = 0$ の解であって，$z_0 \\neq 0$ となることを示せ。\n\n(2) $|\\alpha | \\neq |\\beta |$ のとき，$z$ の方程式\n$\\alpha z + \\beta \\bar{z} + 1 = 0 \\cdots$ ①\nの解の実部と虚部を $a$，$b$，$c$，$d$ で表せ。\n\n(3) $|\\alpha | = |\\beta |$ かつ方程式 ① がある複素数 $z_1$ を解にもつとする。このとき，① は $z_1$ と異なる解をもつことを示せ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

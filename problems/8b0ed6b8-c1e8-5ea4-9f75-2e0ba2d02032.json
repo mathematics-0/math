@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "8b0ed6b8-c1e8-5ea4-9f75-2e0ba2d02032",
+  "title": "北大 2003年度 文系第3問",
+  "genre": "図形と計量",
+  "difficulty": 5,
+  "type": "文系",
+  "university": "北大",
+  "year": 2003,
+  "term": "前期",
+  "problem": "一辺の長さが $3$ の正三角形 $ABC$ を底面とする四面体 $PABC$ を考える。$PA = PB = PC = 2$ とする。\n\n(1) 四面体 $PABC$ の体積を求めよ。\n\n(2) 辺 $AB$ 上の点 $E$ と辺 $AC$ 上の点 $F$ が $AE = AF$，$\\cos \\angle EPF = \\dfrac{4}{5}$ を満たすとき，長さ $AE$ を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

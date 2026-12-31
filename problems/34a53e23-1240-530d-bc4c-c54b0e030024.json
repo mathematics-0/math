@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "34a53e23-1240-530d-bc4c-c54b0e030024",
+  "title": "北大 2010年度 文系第4問",
+  "genre": "図形と計量",
+  "difficulty": 4,
+  "type": "文系",
+  "university": "北大",
+  "year": 2010,
+  "term": "前期",
+  "problem": "直角三角形 $ABC$ において，$\\angle A = \\dfrac{\\pi}{2}$，$AB = 1$ であるとする。$\\angle B = \\theta$ とおく。点 $C$ から辺 $AB$ に垂線 $CD$ を下ろし，点 $D$ から辺 $BC$ に垂線 $DE$ を下ろす。$AE$ と $CD$ の交点を $F$ とする。\n\n(1) $\\dfrac{DE}{AC}$ を $\\theta$ で表せ。\n\n(2) $\\triangle FEC$ の面積を $\\theta$ で表せ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

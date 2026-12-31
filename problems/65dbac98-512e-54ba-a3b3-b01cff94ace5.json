@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "65dbac98-512e-54ba-a3b3-b01cff94ace5",
+  "title": "北大 2022年度 文系第2問",
+  "genre": "数列",
+  "difficulty": 5,
+  "type": "文系",
+  "university": "北大",
+  "year": 2022,
+  "term": "前期",
+  "problem": "$\\{a_n\\}$ を $a_1 = -15$ および\n$a_{n+1} = a_n + n^5 - 2$ （$n = 1, 2, 3, \\cdots$）\nをみたす数列とする。\n(1) $a_n$ が最小となる自然数 $n$ をすべて求めよ。\n(2) $\\{a_n\\}$ の一般項を求めよ。\n(3) $\\displaystyle \\sum _{k=1}^n a_k$ が最小となる自然数 $n$ をすべて求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

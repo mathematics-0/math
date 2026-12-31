@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "0b24fc9c-6953-55ce-a52e-3b54cfcecac8",
+  "title": "北大 1999年度 理系第4問",
+  "genre": "積分法",
+  "difficulty": 6,
+  "type": "理系",
+  "university": "北大",
+  "year": 1999,
+  "term": "前期",
+  "problem": "$f(x)$ を周期 $1$ の周期関数とする。すなわち，$f(x + 1) = f(x)$ （$-\\infty < x < \\infty$） とする。$a$ を実数とし，$\\displaystyle p = \\int _0^1 e^{ax} f(x) dx$ とするとき，次の問いに答えよ。\n\n(1) $n$ を自然数とするとき，$\\displaystyle \\int _n^{n+1} e^{ax} f(x) dx$ を $p$ を用いて表せ。\n\n(2) $n$ を自然数とするとき，$\\displaystyle \\int _0^n e^{ax} f(x) dx$ を $p$ を用いて表せ。\n\n(3) 周期 $1$ の周期関数 $f(x)$ が $0 \\leqq x \\leqq 1$ の範囲で\n$f(x) = -\\left|x - \\dfrac{1}{2}\\right| + \\dfrac{3}{2}$\nであるとき，$\\displaystyle \\lim _{n\\to \\infty } \\int _0^n e^{-x} f(x) dx$ を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

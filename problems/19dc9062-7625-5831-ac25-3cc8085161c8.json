@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "19dc9062-7625-5831-ac25-3cc8085161c8",
+  "title": "北大 2014年度 文系第3問",
+  "genre": "ベクトル",
+  "difficulty": 5,
+  "type": "文系",
+  "university": "北大",
+  "year": 2014,
+  "term": "前期",
+  "problem": "$\\triangle ABC$ を線分 $BC$ を斜辺とする直角二等辺三角形とし，その外接円の中心を $O$ とする。正の実数 $p$ に対して，$BC$ を $(p + 1) : p$ に外分する点を $D$ とし，線分 $AD$ と $\\triangle ABC$ の外接円との交点で $A$ と異なる点を $X$ とする。\n\n(1) ベクトル $\\overrightarrow{OD}$ を $\\overrightarrow{OC}$，$p$ を用いて表せ。\n\n(2) ベクトル $\\overrightarrow{OX}$ を $\\overrightarrow{OA}$，$\\overrightarrow{OC}$，$p$ を用いて表せ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

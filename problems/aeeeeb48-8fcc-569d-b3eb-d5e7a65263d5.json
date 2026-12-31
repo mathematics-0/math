@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "aeeeeb48-8fcc-569d-b3eb-d5e7a65263d5",
+  "title": "北大 2005年度 理系第1問",
+  "genre": "積分法",
+  "difficulty": 6,
+  "type": "理系",
+  "university": "北大",
+  "year": 2005,
+  "term": "前期",
+  "problem": "次の問いに答えよ。\n\n(1) 方程式 $e^{2a} - 2e^a - 1 = 0$ を満たす実数 $a$ を求めよ。ただし，$e$ は自然対数の底とする。\n\n(2) $t \\geqq 0$ に対して $\\displaystyle F(t) = \\int_0^t \\dfrac{e^x}{e^x + e^{2t}} dx$ を求めよ。\n\n(3) $t \\geqq 0$ の範囲での $F(t)$ の最大値と，最大値を与える $t$ の値を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

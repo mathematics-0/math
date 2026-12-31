@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "e7d3f728-9231-5a9b-ba61-a73a875d0259",
+  "title": "北大 2013年度 理系第5問",
+  "genre": "積分法",
+  "difficulty": 6,
+  "type": "理系",
+  "university": "北大",
+  "year": 2013,
+  "term": "前期",
+  "problem": "区間 $-\\infty < x < \\infty$ で定義された連続関数 $f(x)$ に対して $\\displaystyle F(x) = \\int _0^{2x} t f(2x - t) dt$ とおく。\n\n(1) $\\displaystyle F\\left(\\dfrac{x}{2}\\right) = \\int_0^x (x - s) f(s) ds$ となることを示せ。\n\n(2) $2$ 次導関数 $F''$ を $f$ で表せ。\n\n(3) $F$ が $3$ 次多項式で $F(1) = f(1) = 1$ となるとき，$f$ と $F$ を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

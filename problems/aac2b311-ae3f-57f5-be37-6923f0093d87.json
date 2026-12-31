@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "aac2b311-ae3f-57f5-be37-6923f0093d87",
+  "title": "北大 2025年度 文系第2問",
+  "genre": "図形と計量",
+  "difficulty": 3,
+  "type": "文系",
+  "university": "北大",
+  "year": 2025,
+  "term": "前期",
+  "problem": "整数$a,b,c$ は条件\n$2\\leqq a<b<c\\leqq 6$\nを満たすとする。\n(1) 不等式 $a+b>c$ を満たすような $(a,b,c)$をすべて挙げよ。\n(2) 不等式 $a^2+b^2\\geqq c^2$  を満たすような $(a,b,c)$をすべて挙げよ。\n(3) (2)で求めた各 $(a,b,c)$について，頂点$A,B,C$ と向かい合う辺の長さがそれぞれ$a,b,c$ で与えられる $\\triangle ABC$ を考える。このようなすべての $\\triangle ABC$ について  $\\cos \\angle ACB$  を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

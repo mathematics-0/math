@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "01d47f96-65be-59e2-96a7-beb8f43f0f6e",
+  "title": "北大 2018年度 理系第5問",
+  "genre": "積分法",
+  "difficulty": 5,
+  "type": "理系",
+  "university": "北大",
+  "year": 2018,
+  "term": "前期",
+  "problem": "$2$ つの関数\n$f(x) = \\cos x$，$g(x) = \\sqrt{\\frac{\\pi^2}{2} - x^2} - \\dfrac{\\pi}{2}$\nがある。\n\n(1) $0 \\leqq x \\leqq \\dfrac{\\pi}{2}$ のとき，不等式 $\\dfrac{2}{\\pi}x \\leqq \\sin x$ が成り立つことを示せ。\n\n(2) $0 \\leqq x \\leqq \\dfrac{\\pi}{2}$ のとき，不等式 $g(x) \\leqq f(x)$ が成り立つことを示せ。\n\n(3) $0 \\leqq x \\leqq \\dfrac{\\pi}{2}$ の範囲において，$2$ つの曲線 $y = f(x)$，$y = g(x)$ および $y$ 軸が囲む部分の面積を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

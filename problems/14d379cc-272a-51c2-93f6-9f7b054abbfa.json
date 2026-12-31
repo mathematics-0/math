@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "14d379cc-272a-51c2-93f6-9f7b054abbfa",
+  "title": "北大 2001年度 文系第2問",
+  "genre": "二次関数",
+  "difficulty": 4,
+  "type": "文系",
+  "university": "北大",
+  "year": 2001,
+  "term": "前期",
+  "problem": "次の問いに答えよ。\n\n(1) 関数 $y = |x - 1| + |x - 2| + |x - 3|$ のグラフをかけ。\n\n(2) $n = 1$，$2$，$3$，… のとき，$x$ の関数 $\\displaystyle y = \\sum _{k=1}^{2n+1} |x - k|$ の最小値とそれを与える $x$ を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

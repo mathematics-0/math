@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "ccf2a388-8b28-5ca6-914c-156238cccc52",
+  "title": "北大 2009年度 理系第2問",
+  "genre": "数列",
+  "difficulty": 4,
+  "type": "理系",
+  "university": "北大",
+  "year": 2009,
+  "term": "前期",
+  "problem": "直角三角形 $\\triangle ABC$ において $\\angle B$ は直角であるとし，辺 $AC$ の長さを $\\alpha$ とする。辺 $AC$ を $n$ 等分し，その分点を $A$ に近い方から順に $D_1$，$D_2$，$D_3$，…，$D_{n-1}$ とおく。$1 \\leqq k \\leqq n - 1$ に対し，線分 $BD_k$ の長さを $L_k$ とする。このとき，以下の問いに答えよ。\n\n(1) $\\displaystyle S_n = \\sum _{k=1}^{n-1} (L_k)^2$ を $\\alpha$ と $n$ で表せ。\n\n(2) $\\displaystyle \\lim_{n\\to \\infty } \\dfrac{S_n}{n}$ を $\\alpha$ で表せ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

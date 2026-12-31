@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "c7c4d0e7-32d4-5eed-b9b6-aa75801c254e",
+  "title": "北大 2013年度 文系第3問",
+  "genre": "ベクトル",
+  "difficulty": 5,
+  "type": "文系",
+  "university": "北大",
+  "year": 2013,
+  "term": "前期",
+  "problem": "空間ベクトル $\\vec{a} = (1, 0, 0)$，$\\vec{b}$，$\\vec{c}$，$\\vec{d}$ を考える。$|\\vec{b}| = |\\vec{c}| = |\\vec{d}| = 1$ で，$\\vec{b}$ は $xy$ 平面上にあり，その $y$ 成分は正とする。また，$\\vec{a}\\cdot \\vec{b} = p$ とおく。\n\n(1) $|p| < 1$ であることを示せ。また，$p$ を用いて $\\vec{b}$ の成分表示を書け。\n\n(2) $\\vec{c}$ と $\\vec{d}$ は相異なり，$\\vec{a}\\cdot \\vec{c} = \\vec{a}\\cdot \\vec{d} = \\vec{b}\\cdot \\vec{c} = \\vec{b}\\cdot \\vec{d} = p$ をみたすとする。$\\vec{c}$ の $z$ 成分が正のとき，$p$ を用いて $\\vec{c}$ と $\\vec{d}$ の成分表示を書け。\n\n(3) 上の条件に加えて $\\vec{c}\\cdot \\vec{d} = p$ であるとき $p$ の値を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

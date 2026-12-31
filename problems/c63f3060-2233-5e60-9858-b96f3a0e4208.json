@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "c63f3060-2233-5e60-9858-b96f3a0e4208",
+  "title": "北大 2016年度 理系第2問",
+  "genre": "積分法",
+  "difficulty": 6,
+  "type": "理系",
+  "university": "北大",
+  "year": 2016,
+  "term": "前期",
+  "problem": "$a > 0$ に対し，関数 $f(x)$ が $\\displaystyle f(x) = \\int_{-a}^a \\{e^{-\\frac{x}{2a}} + f(t) \\sin t\\} dt$ をみたすとする。\n\n(1) $f(x)$ を求めよ。\n\n(2) $0 < a \\leqq 2\\pi$ において，$\\displaystyle g(a) = \\int _{-a}^a f(t) \\sin t dt$ の最小値とそのときの $a$ の値を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

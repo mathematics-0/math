@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "4ad8d32c-fa61-5b92-ad40-293ea654afff",
+  "title": "北大 2020年度 文系第2問",
+  "genre": "三角関数",
+  "difficulty": 4,
+  "type": "文系",
+  "university": "北大",
+  "year": 2020,
+  "term": "前期",
+  "problem": "関数 $f(\\theta ) = \\dfrac{1}{\\sqrt{2}}\\sin 2\\theta - \\sin \\theta + \\cos \\theta$ （$0 \\leqq \\theta \\leqq \\pi$） を考える。\n(1) $t = \\sin \\theta - \\cos \\theta$ とおく。$f(\\theta )$ を $t$ の式で表せ。\n(2) $f(\\theta )$ の最大値と最小値，およびそのときの $\\theta$ の値を求めよ。\n(3) $a$ を実数の定数とする。$f(\\theta ) = a$ となる $\\theta$ がちょうど $2$ 個であるような $a$ の範囲を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

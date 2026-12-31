@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "73a704d0-9b40-5299-a354-3ab965d7097c",
+  "title": "北大 2020年度 理系第1問",
+  "genre": "ベクトル",
+  "difficulty": 4,
+  "type": "理系",
+  "university": "北大",
+  "year": 2020,
+  "term": "前期",
+  "problem": "三角形 $ABC$ について $|\\overrightarrow{AB}| = 1$，$|\\overrightarrow{AC}| = 2$，$|\\overrightarrow{BC}| = \\sqrt 6$ が成立しているとする。三角形 $ABC$ の外接円の中心を $O$ とし，直線 $AO$ と外接円との $A$ 以外の交点を $P$ とする。\n(1) $\\overrightarrow{AB}$ と $\\overrightarrow{AC}$ の内積を求めよ。\n(2) $\\overrightarrow{AP} = s \\overrightarrow{AB} + t \\overrightarrow{AC}$ が成り立つような実数 $s$，$t$ を求めよ。\n(3) 直線 $AP$ と直線 $BC$ の交点を $D$ とするとき，線分 $AD$ の長さを求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "6f9a3df1-96d9-5f46-a46f-bcbb705fcb66",
+  "title": "北大 2012年度 理系第1問",
+  "genre": "ベクトル",
+  "difficulty": 6,
+  "type": "理系",
+  "university": "北大",
+  "year": 2012,
+  "term": "前期",
+  "problem": "$k$ は実数，$a$，$b$，$c$，$d$ は $ad - bc = 1$ を満たす実数とする。行列 $A = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$ の表す移動は以下の $3$ 条件を満たすとする。\n(イ) 直線 $y = x$ 上の点は直線 $y = x$ 上の点に移る。\n(ロ) 直線 $y = -x$ 上の点は直線 $y = -x$ 上の点に移る。\n(ハ) $x$ 軸上の点は直線 $y = kx$ 上の点に移る。\n\n(1) $k$ のとりうる値の範囲を求めよ。\n\n(2) $A$ を $k$ で表せ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

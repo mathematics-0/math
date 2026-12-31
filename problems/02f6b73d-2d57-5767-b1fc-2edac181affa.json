@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "02f6b73d-2d57-5767-b1fc-2edac181affa",
+  "title": "北大 1996年度 理系第5問",
+  "genre": "積分法",
+  "difficulty": 7,
+  "type": "理系",
+  "university": "北大",
+  "year": 1996,
+  "term": "前期",
+  "problem": "$a$ を $0 \\leqq a < 1$ の範囲の数とする。\n$\\displaystyle F(a) = \\int _1^2 |\\log (x - a)| dx$\nとおくとき，$F(a)$ の最小値とそれを与える $a$ の値を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

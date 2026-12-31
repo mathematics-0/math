@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "9e3e356a-4a4c-545a-a0fc-e88d204dab05",
+  "title": "北大 2024年度 理系第4問",
+  "genre": "ベクトル",
+  "difficulty": 4,
+  "type": "理系",
+  "university": "北大",
+  "year": 2024,
+  "term": "前期",
+  "problem": "三角形 $OAB$ が，$|\\overrightarrow{OA}| = 3$，$|\\overrightarrow{AB}| = 5$，$\\overrightarrow{OA}\\cdot \\overrightarrow{OB} = 10$ をみたしているとする。三角形 $OAB$ の内接円の中心を $I$ とし，この内接円と辺 $OA$ の接点を $H$ とする。\n(1) 辺 $OB$ の長さを求めよ。\n(2) $\\overrightarrow{OI}$ を $\\overrightarrow{OA}$ と $\\overrightarrow{OB}$ を用いて表せ。\n(3) $\\overrightarrow{HI}$ を $\\overrightarrow{OA}$ と $\\overrightarrow{OB}$ を用いて表せ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

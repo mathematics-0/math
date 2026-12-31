@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "2d2f7927-878e-577b-8078-d00a1b3a158f",
+  "title": "北大 2010年度 理系第4問",
+  "genre": "積分法",
+  "difficulty": 7,
+  "type": "理系",
+  "university": "北大",
+  "year": 2010,
+  "term": "前期",
+  "problem": "$0 \\leqq x \\leqq 1$ に対して $\\displaystyle f(x) = \\int _0^1 e^{-|t-x|} t(1 - t) dt$ と定める。ただし，$e = 2.718\\cdots$ は自然対数の底である。\n\n(1) 不定積分 $\\displaystyle I_1 = \\int t e^t dt$，$\\displaystyle I_2 = \\int t^2 e^t dt$ を求めよ。\n\n(2) $f(x)$ を $x$ の指数関数と多項式を用いて表せ。\n\n(3) $f(x)$ は $x = \\dfrac{1}{2}$ で極大となることを示せ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

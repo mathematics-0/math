@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "60526147-2f74-5176-96da-9a37bf64ee3e",
+  "title": "北大 2008年度 文系第2問",
+  "genre": "図形と方程式",
+  "difficulty": 7,
+  "type": "文系",
+  "university": "北大",
+  "year": 2008,
+  "term": "前期",
+  "problem": "$a$ を定数とする。$xy$ 平面上の点の集合 $X(a)$，$L$ を次のように定める。\n・$X(a) = \\left\\{(x, y) | (x - a)^2 + y^2 \\leqq \\dfrac{(a + 1)^2}{4}\\right\\}$\n・$L = \\{(x, y) | y = x - 1\\}$\n\n(1) $X(a) \\cap L = \\varphi$ となるような $a$ の値の範囲を求めよ。（ただし，$\\varphi$ は空集合を表す。）\n\n(2) いかなる実数 $a$ に対しても $P \\notin X(a)$ となるような点 $P$ の集合を求め，$xy$ 平面上に図示せよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

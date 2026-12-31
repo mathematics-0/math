@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "0fed9ace-931d-560b-9f54-899e7c059c39",
+  "title": "北大 2026年度 文系第1問",
+  "genre": "微分・積分",
+  "difficulty": 3,
+  "type": "文系",
+  "university": "北大",
+  "year": 2026,
+  "term": "前期",
+  "problem": "関数 $f(x) = x^3 - 2x^2$ について，次の問いに答えよ。ただし，$a$ は $a > 2$ を満たす定数とする。\n(1) $f(x)$ の極値をすべて求めよ。\n(2) $0 \\leqq x \\leqq a$ における $f(x)$ の最大値を求めよ。\n(3) 定積分 $\\displaystyle \\int _{0}^{a} |f(x)| dx$ を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

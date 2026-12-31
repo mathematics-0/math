@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "1c2e99a2-5925-5fd4-bd1d-b3b0d5bb2930",
+  "title": "北大 2026年度 理系第1問",
+  "genre": "数列",
+  "difficulty": 4,
+  "type": "理系",
+  "university": "北大",
+  "year": 2026,
+  "term": "前期",
+  "problem": "数列 $\\{a_n\\}$ は次の条件を満たすとする。\n$a_1 = -8, a_{n+1}(a_n + 1) = 2 (n = 1, 2, 3, \\cdots )$\n次の問いに答えよ。\n(1) $a_n \\neq -2 (n = 1, 2, 3, \\cdots )$ を示せ。\n(2) $b_n = \\dfrac{1}{a_n + 2}$ とおく。$b_{n+1}$ を $b_n$ で表せ。\n(3) $\\{a_n\\}$ の一般項を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

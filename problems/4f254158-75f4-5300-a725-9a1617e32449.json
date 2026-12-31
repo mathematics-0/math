@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "4f254158-75f4-5300-a725-9a1617e32449",
+  "title": "北大 2002年度 文系第1問",
+  "genre": "微分・積分",
+  "difficulty": 3,
+  "type": "文系",
+  "university": "北大",
+  "year": 2002,
+  "term": "前期",
+  "problem": "関数 $f(x)$，$g(x)$ を次のように定める。\n・$f(x) = x^2 + ax + b$\n・$g(x) = x + c$\nただし，$a$，$b$，$c$ は定数とする。\n\n(1) $\\displaystyle \\int _0^1 f(x) dx = \\int _0^1 g(x) dx$ となるための $a$，$b$，$c$ の満たす条件を求めよ。\n\n(2) (1)の条件のもとで，$0 \\leqq x \\leqq 1$ における $2$ つの関数のグラフの共有点の個数を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

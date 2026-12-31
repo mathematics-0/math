@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "66ce0742-4b93-5a2d-8666-55f0e9534b35",
+  "title": "北大 1995年度 理系第3問",
+  "genre": "微分法",
+  "difficulty": 6,
+  "type": "理系",
+  "university": "北大",
+  "year": 1995,
+  "term": "前期",
+  "problem": "$f(x) = 2 e^x + e^{-x} - \\sin x$ とする。$f(x) = 0$ となる $x$ は $0 \\leqq x \\leqq \\pi$ の範囲にはちょうど $2$ 個存在し，$1$ 個は区間 $\\left[0, \\dfrac{\\pi}{2}\\right]$ に，$1$ 個は区間 $\\left[\\dfrac{\\pi}{2}, \\pi \\right]$ にあることを示せ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

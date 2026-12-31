@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "309c6c20-f260-5ab1-b280-360b098e1f1f",
+  "title": "北大 2022年度 文系第3問",
+  "genre": "図形と計量",
+  "difficulty": 6,
+  "type": "文系",
+  "university": "北大",
+  "year": 2022,
+  "term": "前期",
+  "problem": "$\\angle A = 90^{\\circ}$，$\\angle B = 60^{\\circ}$ である直角三角形 $ABC$ において，その内接円の中心を $O$，半径を $r$ とおく。また $a = BC$ とする。\n(1) $r$ を $a$ で表せ。\n(2) 次の条件をみたす負でない整数 $k$，$l$，$m$，$n$ の組を一つ求めよ。\n$OA : OB = 1 : k + \\sqrt{l}$，$OA : OC = 1 : m + \\sqrt{n}$",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

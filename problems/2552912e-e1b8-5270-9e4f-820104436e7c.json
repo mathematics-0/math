@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "2552912e-e1b8-5270-9e4f-820104436e7c",
+  "title": "北大 2002年度 理系第4問",
+  "genre": "平面上の曲線と複素数平面",
+  "difficulty": 7,
+  "type": "理系",
+  "university": "北大",
+  "year": 2002,
+  "term": "前期",
+  "problem": "$n$ を $3$ 以上の自然数とするとき，次を示せ。ただし，$\\alpha = \\cos \\left(\\dfrac{2\\pi}{n}\\right) + i \\sin \\left(\\dfrac{2\\pi}{n}\\right)$ とし，$i$ を虚数単位とする。\n\n(1) $\\alpha^k + \\bar{\\alpha }^k = 2 \\cos \\left(\\dfrac{2\\pi k}{n}\\right)$ ただし，$k$ は自然数とし，$\\bar{\\alpha }$ は $\\alpha$ に共役な複素数とする。\n\n(2) $n = (1 - \\alpha )(1 - \\alpha ^2)\\cdots (1 - \\alpha ^{n-1})$\n\n(3) $\\dfrac{n}{2^{n-1}} = \\sin \\left(\\dfrac{\\pi}{n}\\right) \\sin \\left(\\dfrac{2\\pi}{n}\\right)\\cdots \\sin \\left(\\dfrac{(n - 1)\\pi}{n}\\right)$",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

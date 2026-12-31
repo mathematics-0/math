@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "c21b8e17-a292-5a0b-acdb-d0439016fcb6",
+  "title": "北大 2026年度 理系第3問",
+  "genre": "平面上の曲線と複素数平面",
+  "difficulty": 4,
+  "type": "理系",
+  "university": "北大",
+  "year": 2026,
+  "term": "前期",
+  "problem": "複素数平面上に原点 $O$ を中心とする半径 $1$ の円 $C$ を考える。次の問いに答えよ。\n(1) $C$ 上の点 $\\alpha$ は $|\\alpha + \\bar{\\alpha }| = |\\alpha - \\bar{\\alpha }|$ を満たし，$\\alpha$ の偏角 $\\theta$ は $\\dfrac{\\pi}{2} < \\theta < \\pi$ を満たすとする。$\\alpha$ を求めよ。\n(2) $\\beta$ は虚部が正の複素数で，$\\beta ^3 = 1$ を満たすとする。点 $z$ が $\\beta$ を除く $C$上を動くとき，$w(z - \\beta ) = 1$ を満たす点 $w$ が描く図形を複素数平面上に図示せよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}
