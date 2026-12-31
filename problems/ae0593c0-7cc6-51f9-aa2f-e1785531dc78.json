@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "ae0593c0-7cc6-51f9-aa2f-e1785531dc78",
+  "title": "北大 2021年度 理系第5問",
+  "genre": "積分法",
+  "difficulty": 5,
+  "type": "理系",
+  "university": "北大",
+  "year": 2021,
+  "term": "前期",
+  "problem": "座標平面上で，媒介変数 $\\theta$ を用いて $x = (1 + \\cos \\theta )\\cos \\theta$，$y = \\sin \\theta$ （$0 \\leqq \\theta \\leqq \\pi$） と表される曲線 $C$ がある。$C$ 上の点で $x$ 座標の値が最小になる点を $A$ とし，$A$ の $x$ 座標の値を $a$ とおく。$B$ を点 $(a, 0)$，$O$ を原点 $(0, 0)$ とする。\n(1) $a$ を求めよ。\n(2) 線分 $AB$ と線分 $OB$ と $C$ で囲まれた部分の面積を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

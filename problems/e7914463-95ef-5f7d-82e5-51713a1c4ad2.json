@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "e7914463-95ef-5f7d-82e5-51713a1c4ad2",
+  "title": "北大 1997年度 理系第3問",
+  "genre": "数列",
+  "difficulty": 5,
+  "type": "理系",
+  "university": "北大",
+  "year": 1997,
+  "term": "前期",
+  "problem": "$p$ を $0$ でない実数とする。数列 $a_1$，$a_2$，… をつぎのように定義する。\n$a_1 = 1$，$a_{n+1} = p a_n + p^{-n}$ （$n = 1$，$2$，…）。\n\n(1) $|p| = 1$ のとき，$a_n$ を求めよ。\n\n(2) $|p| \\neq 1$ のとき，$a_n$ を求めよ。\n\n(3) $\\displaystyle \\lim_{n\\to \\infty } \\dfrac{a_{n+1}}{a_n}$ を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

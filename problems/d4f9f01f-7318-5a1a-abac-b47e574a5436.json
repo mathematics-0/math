@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "d4f9f01f-7318-5a1a-abac-b47e574a5436",
+  "title": "北大 2026年度 文系第3問",
+  "genre": "ベクトル",
+  "difficulty": 3,
+  "type": "文系",
+  "university": "北大",
+  "year": 2026,
+  "term": "前期",
+  "problem": "$O$ を原点とする座標空間に $3$ 点 $A(0, 1, 0), B(0, 1, 2), C(-1, 0, -2)$ をとる。\n$3$ 点 $A, B, C$ を通る平面上に点 $H$ をとる。次の問いに答えよ。\n(1) $\\overrightarrow{AH} = s\\cdot \\overrightarrow{AB} + t\\cdot \\overrightarrow{AC}$ を満たす実数 $s, t$ をとる。$H$ の座標を $s$ と $t$ を用いて表せ。\n(2) $3$ 点 $A, B, C$ を通る平面と直線 $OH$ が直交するとき，$H$ の座標を求めよ。\n(3) 四面体 $OABC$ の体積を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

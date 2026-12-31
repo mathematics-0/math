@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "daa4248a-9062-549d-aa78-33aec55d4088",
+  "title": "北大 2005年度 文系第1問",
+  "genre": "微分・積分",
+  "difficulty": 4,
+  "type": "文系",
+  "university": "北大",
+  "year": 2005,
+  "term": "前期",
+  "problem": "次の問いに答えよ。\n\n(1) $x$ についての $2$ 次方程式 $x^2 - 2kx - 3k^2 + 1 = 0$ が虚数解をもつような実数 $k$ の値の範囲を求めよ。\n\n(2) (1)で求めた $k$ の範囲で $\\displaystyle F(k) = \\int _0^k (x^2 - 2kx - 3k^2 + 1) dx$ の最小値と最大値を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

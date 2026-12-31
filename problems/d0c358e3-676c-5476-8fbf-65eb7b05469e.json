@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "d0c358e3-676c-5476-8fbf-65eb7b05469e",
+  "title": "北大 2004年度 文系第1問",
+  "genre": "いろいろな式",
+  "difficulty": 4,
+  "type": "文系",
+  "university": "北大",
+  "year": 2004,
+  "term": "前期",
+  "problem": "正の実数 $a$ に対し，$x = a + \\dfrac{1}{a}$，$y = a - \\dfrac{1}{a}$ とおく。このとき $x^8 - y^8$ が最小となる $a$ の値と，その最小値を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

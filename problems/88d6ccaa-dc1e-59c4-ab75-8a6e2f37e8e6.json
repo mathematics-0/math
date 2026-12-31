@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "88d6ccaa-dc1e-59c4-ab75-8a6e2f37e8e6",
+  "title": "北大 2012年度 理系第3問",
+  "genre": "微分法",
+  "difficulty": 6,
+  "type": "理系",
+  "university": "北大",
+  "year": 2012,
+  "term": "前期",
+  "problem": "次の問に答えよ。\n\n(1) $x \\geqq 0$ のとき，$x - \\dfrac{x^3}{6} \\leqq \\sin x \\leqq x$ を示せ。\n\n(2) $x \\geqq 0$ のとき，$\\displaystyle \\dfrac{x^3}{3} - \\dfrac{x^5}{30} \\leqq \\int_0^x t \\sin t dt \\leqq \\dfrac{x^3}{3}$ を示せ。\n\n(3) 極限値 $\\displaystyle \\lim_{x\\to 0} \\dfrac{\\sin x - x \\cos x}{x^3}$ を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "ec369064-db31-5df5-b330-c60dceae950e",
+  "title": "北大 1995年度 理系第2問",
+  "genre": "極限",
+  "difficulty": 6,
+  "type": "理系",
+  "university": "北大",
+  "year": 1995,
+  "term": "前期",
+  "problem": "平面において，つぎの $2$ 本の直線 $l$ と $m$ を考える。ただし，$\\dfrac{\\pi}{4} < \\theta < \\dfrac{\\pi}{2}$ である。\n・$l : y = \\tan \\left(\\theta + \\dfrac{\\pi}{4}\\right) x$\n・$m : y = -x + 2\\left(1 - \\dfrac{2\\theta}{\\pi} \\right)$\n$l$ と $m$ の交点を $(x(\\theta ), y(\\theta ))$ とするとき，つぎの問いに答えよ。\n\n(1) $y(\\theta )$ を求めよ。\n\n(2) $\\displaystyle \\lim_{t\\to 0} \\dfrac{1 + \\tan \\left(\\dfrac{3\\pi}{4} - \\dfrac{\\pi t}{2}\\right)}{t}$ を求めよ。\n\n(3) $\\displaystyle \\lim_{\\theta \\to \\frac{\\pi}{2}} y(\\theta )$ を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

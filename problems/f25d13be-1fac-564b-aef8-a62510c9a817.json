@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "f25d13be-1fac-564b-aef8-a62510c9a817",
+  "title": "北大 2006年度 理系第1問",
+  "genre": "数と式",
+  "difficulty": 4,
+  "type": "理系",
+  "university": "北大",
+  "year": 2006,
+  "term": "前期",
+  "problem": "実数 $x$，$y$，$z$ は $x \\leqq y \\leqq z \\leqq 1$ かつ $4x + 3y + 2z = 1$ をみたすとする。\n\n(1) $x$ の最大値と $y$ の最小値を求めよ。\n\n(2) $3x - y + z$ の値の範囲を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

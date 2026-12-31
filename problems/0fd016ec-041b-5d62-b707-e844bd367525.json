@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "0fd016ec-041b-5d62-b707-e844bd367525",
+  "title": "北大 2016年度 文系第2問",
+  "genre": "微分・積分",
+  "difficulty": 4,
+  "type": "文系",
+  "university": "北大",
+  "year": 2016,
+  "term": "前期",
+  "problem": "$f(x) = |x(x - 2)| + |(x - 1)(x - 4)| + 3x - 10$ （$-2 \\leqq x \\leqq 4$） とおく。\n\n(1) 関数 $y = f(x)$ のグラフをかけ。グラフと $x$ 軸との $2$ つの交点の $x$ 座標 $\\alpha$，$\\beta$（$\\alpha < \\beta$）の値も求めよ。\n\n(2) (1)の $\\alpha$，$\\beta$ に対して，定積分 $\\displaystyle \\int _\\alpha ^\\beta f(x) dx$ の値を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

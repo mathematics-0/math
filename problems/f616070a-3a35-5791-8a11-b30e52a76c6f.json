@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "f616070a-3a35-5791-8a11-b30e52a76c6f",
+  "title": "北大 2005年度 理系第2問",
+  "genre": "極限",
+  "difficulty": 7,
+  "type": "理系",
+  "university": "北大",
+  "year": 2005,
+  "term": "前期",
+  "problem": "$x$，$y$ は $-\\dfrac{\\pi}{2} \\leqq x \\leqq \\dfrac{\\pi}{2}$，$-\\dfrac{\\pi}{2} \\leqq y \\leqq \\dfrac{\\pi}{2}$ を満たすとする。数列 $\\{a_n\\}$ および $\\{b_n\\}$ を次で定める。\n$\\begin{pmatrix} a_1 \\\\ b_1 \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ 0 \\end{pmatrix}$\n$\\begin{pmatrix} a_{n+1} \\\\ b_{n+1} \\end{pmatrix} = \\begin{pmatrix} \\cos x + \\cos y & \\sin x - \\sin y \\\\ -\\sin x + \\sin y & \\cos x + \\cos y \\end{pmatrix} \\begin{pmatrix} a_n \\\\ b_n \\end{pmatrix}$ （$n = 1$，$2$，…）\n\n(1) $c_n = a_n^2 + b_n^2$ （$n = 1$，$2$，…） を求めよ。\n\n(2) (1)の $c_n$ に対して，$\\displaystyle \\lim _{n\\to \\infty } c_n = 0$ となるような $(x, y)$ の範囲を図示せよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

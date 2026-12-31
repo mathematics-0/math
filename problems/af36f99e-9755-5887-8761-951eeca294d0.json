@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "af36f99e-9755-5887-8761-951eeca294d0",
+  "title": "北大 2006年度 理系第4問",
+  "genre": "積分法",
+  "difficulty": 6,
+  "type": "理系",
+  "university": "北大",
+  "year": 2006,
+  "term": "前期",
+  "problem": "(1) 整数 $m$，$n$ に対して積分 $\\displaystyle I_{m,n} = \\int _0^{2\\pi } \\cos mx \\cos nx dx$ を求めよ。\n\n(2) 自然数 $n$ に対して積分 $\\displaystyle J_n = \\int _0^{2\\pi } (\\sum _{k=1}^n k \\cos kx)^2 dx$ を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

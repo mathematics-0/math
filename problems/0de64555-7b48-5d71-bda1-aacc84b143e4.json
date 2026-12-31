@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "0de64555-7b48-5d71-bda1-aacc84b143e4",
+  "title": "北大 1996年度 文系第1問",
+  "genre": "微分・積分",
+  "difficulty": 4,
+  "type": "文系",
+  "university": "北大",
+  "year": 1996,
+  "term": "前期",
+  "problem": "$p$，$q$ は実数で $p > 0$ とし，$f(x) = x^3 - 3p^2 x + q$ とおく。方程式 $f(x) = 0$ が実数解 $\\alpha$，$\\beta$ で $\\alpha < \\beta$ かつ $\\alpha$ が重複解となるものをもつとき，次の問いに答えよ。\n\n(1) $q$，$\\alpha$，$\\beta$ をそれぞれ $p$ を使って表せ。\n\n(2) $x$ 軸と曲線 $y = f(x)$ （$\\alpha \\leqq x \\leqq \\beta$） で囲まれた図形の面積が $2p$ に等しいとき，$p$ の値を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

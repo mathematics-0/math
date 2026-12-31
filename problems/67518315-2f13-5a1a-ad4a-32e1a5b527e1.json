@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "67518315-2f13-5a1a-ad4a-32e1a5b527e1",
+  "title": "北大 2002年度 文系第3問",
+  "genre": "図形と方程式",
+  "difficulty": 5,
+  "type": "文系",
+  "university": "北大",
+  "year": 2002,
+  "term": "前期",
+  "problem": "$a$，$b$ を $2b < 3a < 6b$ を満たす正の定数とする。\n\n(1) 次の連立不等式の表す領域を図示せよ。\n$$\\begin{cases} x + 3y \\leqq 12 \\\\ 3x + y \\leqq 12 \\\\ a(x - 3) + b(y - 2) \\leqq 0 \\\\ x \\geqq 0 \\\\ y \\geqq 0 \\end{cases}$$\n\n(2) 実数 $x$，$y$ が(1)の連立不等式を満たすとき，$x + y$ の最大値を $a$，$b$ を用いて表せ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

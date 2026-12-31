@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "94d5ac25-3047-5235-8617-cb6495dfc805",
+  "title": "北大 2008年度 理系第5問",
+  "genre": "積分法",
+  "difficulty": 6,
+  "type": "理系",
+  "university": "北大",
+  "year": 2008,
+  "term": "前期",
+  "problem": "関数 $f(x)$ と $g(x)$ を $0 \\leqq x \\leqq 1$ の範囲で定義された連続関数とする。\n\n(1) $\\displaystyle f(x) = \\int _0^1 e^{x+t} f(t) dt$ を満たす $f(x)$ は定数関数 $f(x) = 0$ のみであることを示せ。\n\n(2) $\\displaystyle g(x) = \\int _0^1 e^{x+t} g(t) dt + x$ を満たす $g(x)$ を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

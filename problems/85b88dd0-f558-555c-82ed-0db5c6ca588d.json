@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "85b88dd0-f558-555c-82ed-0db5c6ca588d",
+  "title": "北大 2008年度 理系第2問",
+  "genre": "数列",
+  "difficulty": 6,
+  "type": "理系",
+  "university": "北大",
+  "year": 2008,
+  "term": "前期",
+  "problem": "$n$ を自然数とし，$2$ 次正方行列 $A = \\begin{pmatrix} 2 & 1 \\\\ 1 & 2 \\end{pmatrix}$ に対して，$A$ の $n$ 乗を $A^n = \\begin{pmatrix} a_n & b_n \\\\ c_n & d_n \\end{pmatrix}$ と表す。\n\n(1) $a_n = d_n$ と $b_n = c_n$ を示せ。\n\n(2) $n$ が奇数ならば $a_n$ は偶数であること，および，$n$ が偶数ならば $a_n$ は奇数であることを示せ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

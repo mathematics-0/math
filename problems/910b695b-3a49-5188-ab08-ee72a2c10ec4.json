@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "910b695b-3a49-5188-ab08-ee72a2c10ec4",
+  "title": "北大 2008年度 理系第1問",
+  "genre": "二次関数",
+  "difficulty": 6,
+  "type": "理系",
+  "university": "北大",
+  "year": 2008,
+  "term": "前期",
+  "problem": "$\\alpha$，$\\beta$ を $0 < \\alpha < \\beta < 2$ を満たす実数とし，$0 \\leqq x \\leqq 2$ の範囲で定義された関数 $f(x)$ を $f(x) = |(x - \\alpha )(x - \\beta )|$ とする。\n\n(1) $f(x)$ の最大値を $M$ とする。$f(x) = M$ となる $x$ がちょうど $3$ つあるとき，実数 $\\alpha$，$\\beta$ と $M$ の値を求めよ。\n\n(2) (1)で求めた $\\alpha$，$\\beta$ について，$f(x) - mx = 0$ が異なる $3$ つの解をもつような実数 $m$ の値の範囲を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

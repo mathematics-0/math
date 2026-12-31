@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "16514eb0-8198-51d5-9407-133acd4ffc9f",
+  "title": "北大 2006年度 文系第1問",
+  "genre": "いろいろな式",
+  "difficulty": 5,
+  "type": "文系",
+  "university": "北大",
+  "year": 2006,
+  "term": "前期",
+  "problem": "$b$ は実数とし，$c$ は $0$ でない実数とする。$2$ 次方程式 $x^2 + bx + c = 0$ の解を $\\alpha$，$\\beta$ とおく。\n\n(1) $\\alpha$，$\\beta$ はともに $0$ でないことを示せ。\n\n(2) $\\dfrac{\\alpha}{\\beta}$ または $\\dfrac{\\beta}{\\alpha}$ が実数 $r$ に等しいとき，$b^2$ を $c$ と $r$ を用いて表せ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

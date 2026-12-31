@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "c7fd063a-4c0c-5fda-a36b-2e2550c482c2",
+  "title": "北大 2012年度 理系第2問",
+  "genre": "三角関数",
+  "difficulty": 5,
+  "type": "理系",
+  "university": "北大",
+  "year": 2012,
+  "term": "前期",
+  "problem": "$-\\dfrac{\\pi}{2} \\leqq \\theta \\leqq \\dfrac{\\pi}{2}$ で定義された関数 $f(\\theta ) = 4 \\cos 2\\theta \\sin \\theta + 3 \\sqrt{2} \\cos 2\\theta - 4 \\sin \\theta$ を考える。\n\n(1) $x = \\sin \\theta$ とおく。$f(\\theta )$ を $x$ で表せ。\n\n(2) $f(\\theta )$ の最大値と最小値，およびそのときの $\\theta$ の値を求めよ。\n\n(3) 方程式 $f(\\theta ) = k$ が相異なる $3$ つの解をもつような実数 $k$ の値の範囲を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

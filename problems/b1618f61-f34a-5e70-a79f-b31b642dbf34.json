@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "b1618f61-f34a-5e70-a79f-b31b642dbf34",
+  "title": "北大 2017年度 理系第2問",
+  "genre": "微分法",
+  "difficulty": 5,
+  "type": "理系",
+  "university": "北大",
+  "year": 2017,
+  "term": "前期",
+  "problem": "関数 $f(x) = 1 + \\sin x - x \\cos x$ について，以下の問いに答えよ。\n\n(1) $f(x)$ の $0 \\leqq x \\leqq 2\\pi$ における増減を調べ，最大値と最小値を求めよ。\n\n(2) $f(x)$ の不定積分を求めよ。\n\n(3) 次の定積分の値を求めよ。\n$\\displaystyle \\int _0^{2\\pi } |f(x)| dx$",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

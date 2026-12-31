@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "ba4b24e4-4322-5586-9206-4eaa6408e5b3",
+  "title": "北大 2002年度 理系第1問",
+  "genre": "積分法",
+  "difficulty": 6,
+  "type": "理系",
+  "university": "北大",
+  "year": 2002,
+  "term": "前期",
+  "problem": "$f(x)$ を微分可能な関数とする。\n\n(1) $n$ を自然数とするとき，等式 $\\displaystyle \\dfrac{1}{x - 1} \\int_1^x f(t) dt = x^n$ （$x \\neq 1$） を満たす関数 $f(x)$ を求めよ。\n\n(2) 任意の実数 $x$，$a$ に対して，等式 $\\displaystyle \\dfrac{1}{x - a} \\int_a^x f(t) dt = \\dfrac{1}{2}\\{f(x) + f(a)\\}$ （$x \\neq a$） を満たし，かつ条件 $f(0) = 1$ および $f'(0) = 2$ を満たす関数 $f(x)$ を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

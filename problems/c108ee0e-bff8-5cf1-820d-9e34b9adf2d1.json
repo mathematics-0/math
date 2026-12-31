@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "c108ee0e-bff8-5cf1-820d-9e34b9adf2d1",
+  "title": "北大 2014年度 理系第5問",
+  "genre": "積分法",
+  "difficulty": 5,
+  "type": "理系",
+  "university": "北大",
+  "year": 2014,
+  "term": "前期",
+  "problem": "$\\displaystyle f(x) = \\int_x^{x + \\frac{\\pi}{3}} |\\sin \\theta | d\\theta$ とおく。\n\n(1) $f'(x)$ を求めよ。\n\n(2) $0 \\leqq x \\leqq \\pi$ における $f(x)$ の最大値と最小値，およびそのときの $x$ を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

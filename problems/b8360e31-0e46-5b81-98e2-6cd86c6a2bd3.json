@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "b8360e31-0e46-5b81-98e2-6cd86c6a2bd3",
+  "title": "北大 1995年度 理系第4問",
+  "genre": "積分法",
+  "difficulty": 5,
+  "type": "理系",
+  "university": "北大",
+  "year": 1995,
+  "term": "前期",
+  "problem": "関数 $f(x)$ は $x > 0$ で定義され，\n(＊) $\\displaystyle \\int _1^x (t + x) f(t) dt = 4x - 4$\nをみたす。このとき，つぎの問いに答えよ。\n\n(1) (＊)の両辺を微分し，$\\displaystyle y = \\int _1^x f(t) dt$ のみたす微分方程式を求めよ。\n\n(2) $f(x)$ を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "78359ec8-bbe4-5bfb-9ce1-46549c1a8c86",
+  "title": "北大 2001年度 理系第2問",
+  "genre": "微分法",
+  "difficulty": 6,
+  "type": "理系",
+  "university": "北大",
+  "year": 2001,
+  "term": "前期",
+  "problem": "不等式 $\\cos 2x + cx^2 \\geqq 1$ がすべての実数 $x$ について成り立つような定数 $c$ の範囲を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}
