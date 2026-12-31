@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "98ac7051-60c9-53a2-a4ac-c8f65c8d1eea",
+  "title": "北大 2018年度 文系第1問",
+  "genre": "図形と計量",
+  "difficulty": 4,
+  "type": "文系",
+  "university": "北大",
+  "year": 2018,
+  "term": "前期",
+  "problem": "$t > 1$ とする。$\\triangle ABC$ において $AB = \\sqrt{t^2 + 1}$，$BC = t - 1$，$AC = \\sqrt{2}$ とし，点 $O$ を $\\triangle ABC$ の外心とする。\n\n(1) $\\angle ACB$ の大きさを求めよ。\n\n(2) 直線 $CO$ と直線 $AB$ が垂直に交わるときの $t$ の値を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

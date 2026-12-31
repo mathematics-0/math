@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "4d072376-be96-5b14-a2a9-8650526ef7b4",
+  "title": "北大 2002年度 文系第4問",
+  "genre": "平面上の曲線と複素数平面",
+  "difficulty": 5,
+  "type": "文系",
+  "university": "北大",
+  "year": 2002,
+  "term": "前期",
+  "problem": "次の問いに答えよ。ただし，$i$ を虚数単位とする。\n\n(1) $\\alpha = \\cos 72^{\\circ} + i \\sin 72^{\\circ}$ として $x$ についての恒等式\n$(x - \\alpha )(x - \\alpha ^2)(x - \\alpha ^3)(x - \\alpha ^4) = x^4 + x^3 + x^2 + x + 1$\nを示せ。\n\n(2) $n$ は $5$ 以上の自然数とする。$\\beta = \\cos \\left(\\dfrac{360^{\\circ}}{n}\\right) + i \\sin \\left(\\dfrac{360^{\\circ}}{n}\\right)$ として，等式\n$(1 - \\beta )(1 - \\beta ^2)(1 - \\beta ^3)\\cdots (1 - \\beta ^{n-1}) = n$\nを示せ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

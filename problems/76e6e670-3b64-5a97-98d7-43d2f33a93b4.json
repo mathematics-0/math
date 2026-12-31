@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "76e6e670-3b64-5a97-98d7-43d2f33a93b4",
+  "title": "北大 2001年度 理系第4問",
+  "genre": "積分法",
+  "difficulty": 7,
+  "type": "理系",
+  "university": "北大",
+  "year": 2001,
+  "term": "前期",
+  "problem": "$-1 < a < 1$ とする。\n\n(1) 積分 $\\displaystyle \\int_0^a \\dfrac{1}{1 - x^2} dx$ を求めよ。\n\n(2) $n = 1$，$2$，$3$，… のとき，つぎの等式を示せ。\n$\\displaystyle \\int_0^a \\dfrac{x^{2n+2}}{1 - x^2} dx = \\dfrac{1}{2} \\log \\left\\{\\dfrac{1 + a}{1 - a}\\right\\} - \\sum_{k=0}^n \\dfrac{a^{2k+1}}{2k + 1}$\n\n(3) 次の等式を示せ。\n$\\displaystyle \\log \\left\\{\\dfrac{1 + a}{1 - a}\\right\\} = 2 \\sum_{k=0}^\\infty \\dfrac{a^{2k+1}}{2k + 1}$",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

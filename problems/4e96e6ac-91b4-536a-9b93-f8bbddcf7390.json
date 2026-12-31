@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "4e96e6ac-91b4-536a-9b93-f8bbddcf7390",
+  "title": "北大 1999年度 理系第1問",
+  "genre": "図形と計量",
+  "difficulty": 5,
+  "type": "理系",
+  "university": "北大",
+  "year": 1999,
+  "term": "前期",
+  "problem": "三角形 $ABC$ において，面積が $1$ で $AB = 2$ であるとき，\n$BC^2 + (2 \\sqrt{3} - 1) AC^2$\nの値を最小にするような $\\angle BAC$ の大きさを求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "a8da8a9b-82f1-5057-879b-2fd1d78f1dd9",
+  "title": "北大 2010年度 理系第3問",
+  "genre": "極限",
+  "difficulty": 7,
+  "type": "理系",
+  "university": "北大",
+  "year": 2010,
+  "term": "前期",
+  "problem": "正の実数 $r$ と $-\\dfrac{\\pi}{2} < \\theta < \\dfrac{\\pi}{2}$ の範囲の実数 $\\theta$ に対して $a_0 = r \\cos \\theta$，$b_0 = r$ とおく。$a_n$，$b_n$ （$n = 1, 2, 3, \\cdots$） を漸化式 $a_n = \\dfrac{a_{n-1} + b_{n-1}}{2}$，$b_n = \\sqrt{a_n b_{n-1}}$ により定める。以下の問いに答えよ。\n\n(1) $\\dfrac{a_1}{b_1}$，$\\dfrac{a_2}{b_2}$ を $\\theta$ で表せ。\n\n(2) $\\dfrac{a_n}{b_n}$ を $n$ と $\\theta$ で表せ。\n\n(3) $\\theta \\neq 0$ のとき $\\displaystyle \\lim_{n\\to \\infty } a_n = \\lim_{n\\to \\infty } b_n = \\dfrac{r \\sin \\theta}{\\theta}$ を示せ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

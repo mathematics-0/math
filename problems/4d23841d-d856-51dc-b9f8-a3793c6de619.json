@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "4d23841d-d856-51dc-b9f8-a3793c6de619",
+  "title": "北大 1996年度 理系第4問",
+  "genre": "極限",
+  "difficulty": 6,
+  "type": "理系",
+  "university": "北大",
+  "year": 1996,
+  "term": "前期",
+  "problem": "次の問いに答えよ。\n\n(1) 数学的帰納法により次の不等式を証明せよ。ただし，$n = 1$，$2$，$3$，… とする。\n$\\displaystyle \\sum_{k=1}^{2^n} \\dfrac{1}{k} \\geqq \\dfrac{n}{2} + 1$\n\n(2) 次の命題は真か偽か。真ならば証明し，偽ならばその例をあげ理由を説明せよ。\n$\\displaystyle \\lim _{n\\to \\infty } (a_{n+1} - a_n) = 0$ ならば数列 $\\{a_n\\}$ は収束する。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

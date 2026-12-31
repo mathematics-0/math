@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "a78fb24d-bb32-5d87-8488-e51ad61ffa74",
+  "title": "北大 2013年度 文系第1問",
+  "genre": "三角関数",
+  "difficulty": 3,
+  "type": "文系",
+  "university": "北大",
+  "year": 2013,
+  "term": "前期",
+  "problem": "$f(x) = 2\\sin x \\cos x + \\sin x + \\cos x$ （$0 \\leqq x \\leqq 2\\pi$） とする。\n\n(1) $t = \\sin x + \\cos x$ とおき，$f(x)$ を $t$ の関数で表せ。\n\n(2) $t$ の取り得る値の範囲を求めよ。\n\n(3) $f(x)$ の最大値と最小値，およびそのときの $x$ の値を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

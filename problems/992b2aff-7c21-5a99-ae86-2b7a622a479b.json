@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "992b2aff-7c21-5a99-ae86-2b7a622a479b",
+  "title": "北大 2022年度 文系第1問",
+  "genre": "いろいろな式",
+  "difficulty": 4,
+  "type": "文系",
+  "university": "北大",
+  "year": 2022,
+  "term": "前期",
+  "problem": "$k$ を実数の定数とし，\n$f(x) = x^3 - (2k - 1)x^2 + (k^2 - k + 1)x - k + 1$\nとする。\n(1) $f(k - 1)$ の値を求めよ。\n(2) $|k| < 2$ のとき，不等式 $f(x) \\geqq 0$ を解け。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

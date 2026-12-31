@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "b7453097-825e-59a4-816a-fd9841addbaa",
+  "title": "北大 1995年度 文系第1問",
+  "genre": "三角関数",
+  "difficulty": 3,
+  "type": "文系",
+  "university": "北大",
+  "year": 1995,
+  "term": "前期",
+  "problem": "$-\\dfrac{\\pi}{2} < \\theta < \\dfrac{\\pi}{2}$ で，$2 \\cos 2\\theta + a \\sin 2\\theta = 1$ のとき，$\\tan \\theta$ を $a$ を用いて表せ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

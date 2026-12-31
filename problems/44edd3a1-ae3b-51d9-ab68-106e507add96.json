@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "44edd3a1-ae3b-51d9-ab68-106e507add96",
+  "title": "北大 2025年度 理系第3問",
+  "genre": "積分法",
+  "difficulty": 5,
+  "type": "理系",
+  "university": "北大",
+  "year": 2025,
+  "term": "前期",
+  "problem": "実数 $a$ および自然数 $n$ に対して，定積分\n$\\displaystyle I(a,n)=\\int _0^{2\\pi } e^{ax} \\sin (nx)dx$\nを考える。ここで $e$ は自然対数の底である。\n(1) $I(a,n)$を求めよ。\n(2) $a_n=\\dfrac{\\log n}{2\\pi} (n=1,2,3, \\cdots )$ のとき，極限  $\\displaystyle \\lim _{n\\to \\infty } I(a_n,n)$を求めよ。ただし，$\\log n$  は $n$ の自然対数である。また，必要ならば  $\\displaystyle \\lim_{n\\to \\infty } \\dfrac{\\log n}{n}=0$ であることを用いてもよい。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

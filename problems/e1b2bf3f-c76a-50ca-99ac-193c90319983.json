@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "e1b2bf3f-c76a-50ca-99ac-193c90319983",
+  "title": "北大 2011年度 理系第5問",
+  "genre": "積分法",
+  "difficulty": 5,
+  "type": "理系",
+  "university": "北大",
+  "year": 2011,
+  "term": "前期",
+  "problem": "$0 < a < 2\\pi$ とする。$0 < x < 2\\pi$ に対して $\\displaystyle F(x) = \\int _x^{x+a} \\sqrt{1 - \\cos \\theta } d\\theta$ と定める。\n\n(1) $F'(x)$ を求めよ。\n\n(2) $F'(x) \\leqq 0$ となる $x$ の範囲を求めよ。\n\n(3) $F(x)$ の極大値および極小値を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

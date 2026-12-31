@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "08b093ca-d2a1-5cc4-a6f2-18dc5175ec07",
+  "title": "北大 2016年度 文系第4問",
+  "genre": "数学と人間の活動",
+  "difficulty": 5,
+  "type": "文系",
+  "university": "北大",
+  "year": 2016,
+  "term": "前期",
+  "problem": "$x$，$y$ を自然数とする。\n\n(1) $\\dfrac{3x}{x^2 + 2}$ が自然数であるような $x$ をすべて求めよ。\n\n(2) $\\dfrac{3x}{x^2 + 2} + \\dfrac{1}{y}$ が自然数であるような組 $(x, y)$ をすべて求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

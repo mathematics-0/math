@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "66a4a05e-98d9-56cf-9f8e-2a3d204cf144",
+  "title": "北大 2008年度 理系第4問",
+  "genre": "ベクトル",
+  "difficulty": 6,
+  "type": "理系",
+  "university": "北大",
+  "year": 2008,
+  "term": "前期",
+  "problem": "$xyz$ 空間の原点 $O$ と，$O$ を中心とし半径 $1$ の球面上の異なる $4$ 点 $A$，$B$，$C$，$D$ を考える。点 $A\\left(\\cos \\left(\\dfrac{\\alpha}{2}\\right), \\sin \\left(\\dfrac{\\alpha}{2}\\right), 0\\right)$，$B\\left(\\cos \\left(-\\dfrac{\\alpha}{2}\\right), \\sin \\left(-\\dfrac{\\alpha}{2}\\right), 0\\right)$ （$0 < \\alpha < \\pi$）とする。点 $C$，$D$ は $\\angle COA = \\angle COB = \\angle DOA = \\angle DOB$ を満たし，点 $C$ の $z$ 座標は正，点 $D$ の $z$ 座標は負とする。\n\n(1) 点 $C$ の座標を $\\alpha$ と $\\theta = \\angle COA$ （$0 < \\theta < \\pi$）で表せ。\n\n(2) ベクトル $\\overrightarrow{OA}$，$\\overrightarrow{OB}$，$\\overrightarrow{OC}$，$\\overrightarrow{OD}$ の相異なる $2$ つのベクトルのなす角がすべて等しいとき，点 $C$ の座標を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

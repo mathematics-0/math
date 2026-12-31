@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "239aee87-fac9-5f1d-94de-9ca646771adb",
+  "title": "北大 2023年度 文系第2問",
+  "genre": "ベクトル",
+  "difficulty": 5,
+  "type": "文系",
+  "university": "北大",
+  "year": 2023,
+  "term": "前期",
+  "problem": "三角形 $OAB$ は辺の長さが $OA = 3$，$OB = 5$，$AB = 7$ であるとする。また，$\\angle AOB$ の $2$ 等分線と直線 $AB$ との交点を $P$ とし，頂点 $B$ における外角の $2$ 等分線と直線 $OP$ との交点を $Q$ とする。\n(1) $\\overrightarrow{OP}$ を $\\overrightarrow{OA}$，$\\overrightarrow{OB}$ を用いて表せ。また，$|\\overrightarrow{OP}|$ の値を求めよ。\n(2) $\\overrightarrow{OQ}$ を $\\overrightarrow{OA}$，$\\overrightarrow{OB}$ を用いて表せ。また，$|\\overrightarrow{OQ}|$ の値を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

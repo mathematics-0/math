@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "2e519dd0-0355-5d11-97c3-660e2de20ea9",
+  "title": "北大 2021年度 文系第3問",
+  "genre": "三角関数",
+  "difficulty": 4,
+  "type": "文系",
+  "university": "北大",
+  "year": 2021,
+  "term": "前期",
+  "problem": "実数 $x$ に対して，$f(x) = \\sqrt{3} \\sin \\left(x + \\dfrac{\\pi}{6}\\right) + 2 \\sin^2\\left(x + \\dfrac{2\\pi}{3}\\right) + 4 \\cos \\left(2x + \\dfrac{\\pi}{3}\\right)$ とおく。\n(1) $t = \\sin \\left(x + \\dfrac{\\pi}{6}\\right)$ とおく。$\\sin^2\\left(x + \\dfrac{2\\pi}{3}\\right)$ と $\\cos \\left(2x + \\dfrac{\\pi}{3}\\right)$ をそれぞれ $t$ の式で表せ。\n(2) $0 \\leqq x \\leqq \\pi$ のとき，方程式 $f(x) = 0$ の解をすべて求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

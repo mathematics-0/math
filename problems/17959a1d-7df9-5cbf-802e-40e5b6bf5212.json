@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "17959a1d-7df9-5cbf-802e-40e5b6bf5212",
+  "title": "北大 2009年度 理系第5問",
+  "genre": "積分法",
+  "difficulty": 6,
+  "type": "理系",
+  "university": "北大",
+  "year": 2009,
+  "term": "前期",
+  "problem": "自然数 $n$ に対して\n$\\displaystyle a_n = \\int_0^{\\frac{\\pi}{4}} (\\tan x)^{2n} dx$\nとおく。このとき，以下の問いに答えよ。\n\n(1) $a_1$ を求めよ。\n\n(2) $a_{n+1}$ を $a_n$ で表せ。\n\n(3) $\\displaystyle \\lim _{n\\to \\infty } a_n$ を求めよ。\n\n(4) $\\displaystyle \\lim_{n\\to \\infty } \\sum_{k=1}^n \\dfrac{(-1)^{k+1}}{2k - 1}$ を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

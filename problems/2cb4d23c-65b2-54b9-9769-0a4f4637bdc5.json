@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "2cb4d23c-65b2-54b9-9769-0a4f4637bdc5",
+  "title": "北大 2015年度 文系第3問",
+  "genre": "ベクトル",
+  "difficulty": 4,
+  "type": "文系",
+  "university": "北大",
+  "year": 2015,
+  "term": "前期",
+  "problem": "平面において，一直線上にない $3$ 点 $O$，$A$，$B$ がある。$O$ を通り直線 $OA$ と垂直な直線上に $O$ と異なる点 $P$ をとる。$O$ を通り直線 $OB$ と垂直な直線上に $O$ と異なる点 $Q$ をとる。ベクトル $\\overrightarrow{OP} + \\overrightarrow{OQ}$ は $\\overrightarrow{AB}$ に垂直であるとする。\n\n(1) $\\overrightarrow{OP}\\cdot \\overrightarrow{OB} = \\overrightarrow{OQ}\\cdot \\overrightarrow{OA}$ を示せ。\n\n(2) ベクトル $\\overrightarrow{OA}$，$\\overrightarrow{OB}$ のなす角を $\\alpha$ とする。ただし，$0 < \\alpha < \\dfrac{\\pi}{2}$ とする。このときベクトル $\\overrightarrow{OP}$，$\\overrightarrow{OQ}$ のなす角が $\\pi - \\alpha$ であることを示せ。\n\n(3) $\\dfrac{|\\overrightarrow{OP}|}{|\\overrightarrow{OA}|} = \\dfrac{|\\overrightarrow{OQ}|}{|\\overrightarrow{OB}|}$ を示せ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

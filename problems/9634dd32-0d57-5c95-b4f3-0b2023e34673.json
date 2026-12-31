@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "9634dd32-0d57-5c95-b4f3-0b2023e34673",
+  "title": "北大 2022年度 理系第2問",
+  "genre": "数列",
+  "difficulty": 6,
+  "type": "理系",
+  "university": "北大",
+  "year": 2022,
+  "term": "前期",
+  "problem": "$a$ は $a \\neq 1$ をみたす正の実数とする。$xy$ 平面上の点 $P_1$，$P_2$，…，$P_n$，… および $Q_1$，$Q_2$，…，$Q_n$，… が，すべての自然数 $n$ について\n$\\overrightarrow{P_n P_{n+1}} = (1 - a)\\overrightarrow{P_n Q_n}$，$\\overrightarrow{Q_n Q_{n+1}} = \\left(0, \\dfrac{a^{-n}}{1 - a}\\right)$\nをみたしているとする。また，$P_n$ の座標を $(x_n, y_n)$ とする。\n(1) $x_{n+2}$ を $a$，$x_n$，$x_{n+1}$ で表せ。\n(2) $x_1 = 0$，$x_2 = 1$ のとき，数列 $\\{x_n\\}$ の一般項を求めよ。\n(3) $y_1 = \\dfrac{a}{(1 - a)^2}$，$y_2 - y_1 = 1$ のとき，数列 $\\{y_n\\}$ の一般項を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

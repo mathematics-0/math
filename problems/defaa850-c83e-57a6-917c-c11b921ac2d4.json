@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "defaa850-c83e-57a6-917c-c11b921ac2d4",
+  "title": "北大 2018年度 文系第2問",
+  "genre": "二次関数",
+  "difficulty": 5,
+  "type": "文系",
+  "university": "北大",
+  "year": 2018,
+  "term": "前期",
+  "problem": "$a$ と $b$ は実数とし，関数 $f(x) = x^2 + ax + b$ の $0 \\leqq x \\leqq 1$ における最小値を $m$ とする。\n\n(1) $m$ を $a$ と $b$ で表せ。\n\n(2) $a + 2b \\leqq 2$ を満たす $a$ と $b$ で $m$ を最大にするものを求めよ。また，このときの $m$ の値を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

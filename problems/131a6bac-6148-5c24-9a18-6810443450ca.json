@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "131a6bac-6148-5c24-9a18-6810443450ca",
+  "title": "北大 2018年度 理系第1問",
+  "genre": "ベクトル",
+  "difficulty": 5,
+  "type": "理系",
+  "university": "北大",
+  "year": 2018,
+  "term": "前期",
+  "problem": "座標空間の $4$ 点 $A\\left(-\\dfrac{\\sqrt{3}}{2}, \\dfrac{1}{2}, 0\\right)$，$B(0, 0, 1)$，$C\\left(-\\dfrac{1}{2}, -\\dfrac{\\sqrt{3}}{2}, -1\\right)$，$D\\left(\\dfrac{1}{2}, \\dfrac{\\sqrt{3}}{2}, -1\\right)$ に対し，\n$\\vec{p} = (1 - t)\\cdot \\overrightarrow{OA} + t\\cdot \\overrightarrow{OB}$，$\\vec{q} = (1 - s)\\cdot \\overrightarrow{OC} + s\\cdot \\overrightarrow{OD}$\nとおく。ただし，$O$ は原点，$s$ と $t$ は実数とする。\n\n(1) $|\\vec{p}|$，$|\\vec{q}|$ と内積 $\\vec{p}\\cdot \\vec{q}$ を $s$，$t$ で表せ。\n\n(2) $t = \\dfrac{1}{2}$ のとき，ベクトル $\\vec{p}$ と $\\vec{q}$ のなす角が $\\dfrac{3}{4}\\pi$ となるような $s$ の値を求めよ。\n\n(3) $s$ と $t$ が実数を動くとき，$|\\vec{p} - \\vec{q}|$ の最小値を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

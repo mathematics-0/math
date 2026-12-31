@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "45a8bd4f-936b-56b4-ab77-82591bfd256a",
+  "title": "北大 1996年度 理系第3問",
+  "genre": "ベクトル",
+  "difficulty": 6,
+  "type": "理系",
+  "university": "北大",
+  "year": 1996,
+  "term": "前期",
+  "problem": "平面上で原点 $O$ と異なる定点を $A(a, b)$ とする。点 $P(x, y)$ は $\\overrightarrow{OA}$ から $\\overrightarrow{OP}$ へはかった角 $\\theta$ が $0 < \\theta < \\dfrac{\\pi}{2}$ となる範囲にあるものとし，$w = \\dfrac{ay - bx}{ax + by}$ とおく。$2$ 点 $X$，$Y$ の間の距離を $XY$ で表すものとする。\n\n(1) $ay - bx$ および $w$ を $OA$，$OP$，$\\theta$ で表せ。\n\n(2) 定数 $k$ を $0 < k < OA$ とする。$0 < AP < k$ であるとき，$w$ のとりうる値の範囲を $a$，$b$，$k$ を用いて表せ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

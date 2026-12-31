@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "cd9d6e36-ac25-5ecd-8d3c-6a30cba40b24",
+  "title": "北大 2006年度 文系第2問",
+  "genre": "ベクトル",
+  "difficulty": 5,
+  "type": "文系",
+  "university": "北大",
+  "year": 2006,
+  "term": "前期",
+  "problem": "空間の $2$ 点 $P$，$Q$ の原点 $O$ を基点とする位置ベクトルが $\\overrightarrow{OP} = (2\\cos t, 2\\sin t, 1)$，$\\overrightarrow{OQ} = (-\\sin 3t, \\cos 3t, -1)$ によって与えられている。ただし，$-180^{\\circ} \\leqq t \\leqq 180^{\\circ}$ とする。\n\n(1) 点 $P$ と点 $Q$ の距離が最小となる $t$ と，そのときの点 $P$ の座標を求めよ。\n\n(2) $\\overrightarrow{OP}$ と $\\overrightarrow{OQ}$ のなす角が $0^{\\circ}$ 以上 $90^{\\circ}$ 以下となる $t$ の範囲を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

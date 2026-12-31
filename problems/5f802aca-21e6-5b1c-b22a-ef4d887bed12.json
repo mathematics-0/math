@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "5f802aca-21e6-5b1c-b22a-ef4d887bed12",
+  "title": "北大 2005年度 文系第2問",
+  "genre": "数列",
+  "difficulty": 5,
+  "type": "文系",
+  "university": "北大",
+  "year": 2005,
+  "term": "前期",
+  "problem": "$2$ 次の整式 $f(x) = x^2 + ax + b$ を考える。すべての自然数 $n$ に対して $\\displaystyle \\dfrac{1}{n} \\sum_{k=1}^n f(k) = \\dfrac{1}{3} f(n)$ が成り立つような $f(x)$ を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

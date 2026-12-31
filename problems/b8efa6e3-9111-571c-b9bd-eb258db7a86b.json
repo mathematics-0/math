@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "b8efa6e3-9111-571c-b9bd-eb258db7a86b",
+  "title": "北大 2025年度 理系第5問",
+  "genre": "場合の数と確率",
+  "difficulty": 6,
+  "type": "理系",
+  "university": "北大",
+  "year": 2025,
+  "term": "前期",
+  "problem": "$n$ を $3$ 以上の整数とする。\n(1) $k$ を整数とする。$k<a<b<c\\leqq k+n$ を満たす整数$a,b,c$ の選び方の総数を $n$ の式で表せ。\n(2) $1\\leqq a<b<c\\leqq 2n$ を満たす整数$a,b,c$ のうち，$a+b>c$ となる$c$ の選び方の総数を $L$ とする。このとき，$L>{}_{n}\\mathrm{C}_{3}$   であることを示せ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

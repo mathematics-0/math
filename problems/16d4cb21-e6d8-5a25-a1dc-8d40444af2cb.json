@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "16d4cb21-e6d8-5a25-a1dc-8d40444af2cb",
+  "title": "北大 2026年度 理系第2問",
+  "genre": "積分法",
+  "difficulty": 5,
+  "type": "理系",
+  "university": "北大",
+  "year": 2026,
+  "term": "前期",
+  "problem": "関数 $f(x)$ を次によって定める。\n$\\displaystyle f(x) = \\int_{0}^{x} \\left\\{\\sin (x - t) - \\dfrac{t}{4}\\right\\}^2 dt$次の問いに答えよ。\n(1) $\\displaystyle \\int _{0}^{x} t\\cdot \\sin (x - t) dt$ を $x$ の式で表せ。\n(2) $f(x)$ を求めよ。\n(3) $\\displaystyle \\lim_{x\\to 0} \\dfrac{f(x)}{x^3}$ を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

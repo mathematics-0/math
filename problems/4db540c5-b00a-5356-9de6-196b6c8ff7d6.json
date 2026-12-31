@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "4db540c5-b00a-5356-9de6-196b6c8ff7d6",
+  "title": "北大 2005年度 理系第3問",
+  "genre": "積分法",
+  "difficulty": 7,
+  "type": "理系",
+  "university": "北大",
+  "year": 2005,
+  "term": "前期",
+  "problem": "$f(x)$ は最高次の係数が $1$ の整式とする。\n\n(1) 自然数 $n$，$m$ に対し，$\\displaystyle \\int _0^n t^m dt \\leqq \\sum _{k=1}^n k^m \\leqq \\int _0^n (t + 1)^m dt$ を示せ。\n\n(2) $f(x)$ の次数を $r$ とするとき，次が成り立つことを示せ。\n$\\displaystyle \\lim_{n\\to \\infty } \\dfrac{1}{n^{r+1}} \\sum_{k=1}^n f(k) = \\dfrac{1}{r + 1}$\n\n(3) すべての自然数 $n$ に対して $\\displaystyle \\dfrac{1}{n} \\sum_{k=1}^n f(k) = \\dfrac{1}{2} f(n)$ が成り立つような $f(x)$ を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

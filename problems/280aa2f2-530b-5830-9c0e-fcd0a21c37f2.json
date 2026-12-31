@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "280aa2f2-530b-5830-9c0e-fcd0a21c37f2",
+  "title": "北大 2025年度 文系第3問",
+  "genre": "数列",
+  "difficulty": 5,
+  "type": "文系",
+  "university": "北大",
+  "year": 2025,
+  "term": "前期",
+  "problem": "数列 $\\{a_n \\}$を次の条件により定める。\n$(n+1)a_{n+2}-(2n+3)a_{n+1} + (n+2)a_n=0 (n=1,2,3, \\cdots )$\n(1) $b_n=a_{n+1}-a_n$とおくと，\n$\\displaystyle b_{n+1}=\\dfrac{n+2}{n+1} \\cdot b_n (n=1,2,3, \\cdots )$\nが成り立つことを示せ。\n(2) 数列 $\\{a_n \\}$の一般項を求めよ。\n(3) $\\displaystyle \\sum_{n=1}^{225} \\dfrac{1}{a_n}$   の値を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

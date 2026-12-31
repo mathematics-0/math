@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "d044b023-44ca-5d6e-8e15-8c5fdeb659ea",
+  "title": "北大 2020年度 理系第4問",
+  "genre": "極限",
+  "difficulty": 6,
+  "type": "理系",
+  "university": "北大",
+  "year": 2020,
+  "term": "前期",
+  "problem": "$\\alpha$ を $0 < \\alpha < 1$ を満たす実数とし，$f(x) = \\sin \\left(\\dfrac{\\pi x}{2}\\right)$ とする。数列 $\\{a_n\\}$ が\n$a_1 = \\alpha$，$a_{n+1} = f(a_n)$ （$n = 1, 2, \\cdots$）\nで定義されるとき，次の問に答えよ。\n(1) すべての自然数 $n$ に対して，$0 < a_n < 1$ かつ $a_{n+1} > a_n$ が成り立つことを示せ。\n(2) $b_n = \\dfrac{1 - a_{n+1}}{1 - a_n}$ とおくとき，すべての自然数 $n$ に対して，$b_{n+1} < b_n$ が成り立つことを示せ。\n(3) $\\displaystyle \\lim _{n\\to \\infty } a_n$ および(2)で定めた $\\{b_n\\}$ に対して $\\displaystyle \\lim _{n\\to \\infty } b_n$ を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

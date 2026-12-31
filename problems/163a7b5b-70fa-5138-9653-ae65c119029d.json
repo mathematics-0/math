@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "163a7b5b-70fa-5138-9653-ae65c119029d",
+  "title": "北大 2010年度 理系第2問",
+  "genre": "ベクトル",
+  "difficulty": 5,
+  "type": "理系",
+  "university": "北大",
+  "year": 2010,
+  "term": "前期",
+  "problem": "実数を成分とする行列 $A = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$ が $A^2 - A + E = O$ を満たすとき，以下の問いに答えよ。ただし，$E$ は単位行列，$O$ は零行列である。\n\n(1) $A$ は逆行列をもつことを示せ。\n\n(2) $a + d$ と $ad - bc$ を求めよ。\n\n(3) $b > 0$，$A^{-1} = \\begin{pmatrix} a & c \\\\ b & d \\end{pmatrix}$ のとき，$A$ を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}
