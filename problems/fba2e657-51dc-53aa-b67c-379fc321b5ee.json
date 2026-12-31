@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "fba2e657-51dc-53aa-b67c-379fc321b5ee",
+  "title": "北大 2016年度 文系第3問",
+  "genre": "図形と計量",
+  "difficulty": 4,
+  "type": "文系",
+  "university": "北大",
+  "year": 2016,
+  "term": "前期",
+  "problem": "$\\triangle ABC$ が，$AB = 2$，$AC = 1 + \\sqrt{3}$，$\\angle ACB = 45^{\\circ}$ をみたすとする。\n\n(1) $\\beta = \\angle ABC$ とおくとき，$\\sin \\beta$ および $\\cos 2\\beta$ の値を求めよ。\n\n(2) (1)の $\\beta$ の値をすべて求めよ。\n\n(3) $\\triangle ABC$ の外接円の中心を $O$ とする。$\\triangle ABC$ が鋭角三角形であるとき，$\\overrightarrow{OC} = s\\cdot \\overrightarrow{OA} + t\\cdot \\overrightarrow{OB}$ をみたす実数 $s$，$t$ を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}

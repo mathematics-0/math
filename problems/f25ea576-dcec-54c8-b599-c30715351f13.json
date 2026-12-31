@@ -1,0 +1,14 @@
+{
+  "format": "math-problem",
+  "id": "f25ea576-dcec-54c8-b599-c30715351f13",
+  "title": "北大 2014年度 理系第2問",
+  "genre": "ベクトル",
+  "difficulty": 5,
+  "type": "理系",
+  "university": "北大",
+  "year": 2014,
+  "term": "前期",
+  "problem": "四面体 $OABC$ は，$OA = OB = OC = 1$，$\\angle AOB = \\angle BOC = \\angle COA = 90^{\\circ}$ をみたす。辺 $OA$ 上の点 $P$ と辺 $OB$ 上の点 $Q$ を $OP = p$，$OQ = q$，$pq = \\dfrac{1}{2}$ となるようにとる。$p + q = t$ とし，$\\triangle CPQ$ の面積を $S$ とする。\n\n(1) $t$ のとり得る値の範囲を求めよ。\n\n(2) $S$ を $t$ で表せ。\n\n(3) $S$ の最小値，およびそのときの $p$，$q$ を求めよ。",
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}
